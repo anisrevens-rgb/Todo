@@ -1,0 +1,20 @@
+.container {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.7);
+    margin-right: 850px; 
+     border-radius: 15px;
+      width: 450px;
+     height: 300px;
+
+  ;
+}
+
+.container p {
+  text-decoration: line-through;
+  color: #555;
+}
+.container h2{
+    padding-top: 20px;
+}
+.container button{
+ background: #ff4d4d;
+}

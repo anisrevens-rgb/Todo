@@ -1,0 +1,39 @@
+
+
+.form-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  padding-left: 30px;
+  padding-top: 15px;
+}
+
+.form-container input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  flex: 1; 
+  max-width: 500px;
+}
+
+.form-container button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+  text-align: center;
+}
+
+.form-container button:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
